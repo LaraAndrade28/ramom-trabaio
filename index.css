@@ -23,11 +23,11 @@ header{
 
 .conteudo{
     display: flex;
-    justify-content:  space-evenly;
     align-items: flex-start;
     background-color: #f7faff;
-    padding: 25px;
+    padding: 20px;
     min-height: calc(100vh - 120px);
+
 }
 
 main{
@@ -105,6 +105,18 @@ aside button:hover{
 
 .rodape a{
     color: white;
+    text-decoration: none;
+}
+.rodape button{
+    padding: 10px 20px;
+    background-color: #1b284d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.rodape button:hover{
+    background-color: #304875;
 }
 header .logo{
     width: 150px;
@@ -113,13 +125,14 @@ header .logo{
 }
 header .button{
     padding: 10px 20px;
-    background-color: #899eda;
+    background-color: #1b284d;
     color: white;
     border: none;
     cursor: pointer;
     position: absolute;
     right: 20px;
     top: 55px;
+    border-radius: 8px;
 }
 
 /* RESPONSIVIDADE */
