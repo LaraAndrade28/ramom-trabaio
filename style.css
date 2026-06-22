@@ -3,117 +3,136 @@
     padding: 0;
     box-sizing: border-box;
 }
-
+ 
 html,
 body{
     width: 100%;
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
 }
-
+ 
 .container{
     width: 100%;
     min-height: 100vh;
 }
-
+ 
 header{
     background-color: #245ace;
     padding: 2px;
 }
-
+ 
 .conteudo{
     display: flex;
     align-items: flex-start;
-    background-color: #f7faff;
+    justify-content: center;
+    gap: 10px;
+    background-color: #ffffff;
     padding: 20px;
-    min-height: calc(100vh - 120px);
-
+    min-height: calc(65vh);
+    max-width: 1100px;
+    margin: 0 auto;
 }
-
+ 
 main{
-    width: 65%;
+    width: 700px;
 }
-
+ 
 main h1{
     margin-bottom: 25px;
 }
-
+ 
 main h2{
     margin-bottom: 25px;
 }
-
+ 
 .conteudo1{
-    width: 70%;
+    width: 100%;
     background-color: #245ace;
     color: white;
     padding: 25px;
+    border-radius: 8px;
+   box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+ 
 }
-
+ 
 .conteudo1 p{
     text-align: justify;
     line-height: 1.5;
+    color: #edf2ff;
 }
-
+ 
 aside{
-    width: 30%;
+    width: 300px;
     background-color: #245ace;
     color: white;
     padding: 40px;
-
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
 }
-
+ 
 .usuario,
 .senha{
     margin-bottom: 20px;
 }
-
+ 
 .usuario h5,
 .senha h5{
     margin-bottom: 5px;
+    color: #edf2ff;
 }
-
+ 
 .usuario input,
 .senha input{
     width: 100%;
     padding: 10px;
     border: none;
     border-radius: 3px;
+    background-color: #edf2ff;
 }
-
+ 
 .senha a{
     display: inline-block;
     margin-top: 5px;
-    color: white;
+    color: #131f3f;
 }
-
+ 
 aside button{
     padding: 10px 20px;
-    background-color: #43464e;
-    color: white;
+    background-color: #1b284d;
+    color: #edf2ff;
     border: none;
     cursor: pointer;
+    border-radius: 8px;
+     justify-content: center;
+     display: flex;
+     margin: 0 auto;
+     margin-top: 0px;
 }
-
+ 
 aside button:hover{
-    background-color: #2c2f36;
+    background-color:  #304875;
 }
-
+ 
 .rodape{
     background-color: #245ace;
     padding: 20px;
 }
-
+ 
 .rodape a{
-    color: white;
+    color: #edf2ff;
     text-decoration: none;
 }
 .rodape button{
     padding: 10px 20px;
     background-color: #1b284d;
-    color: white;
+    color: #edf2ff;
     border: none;
     cursor: pointer;
     border-radius: 8px;
+    justify-content: center;
+     display: flex;
+     margin: 0 auto;
+     margin-top: 0px;
 }
 .rodape button:hover{
     background-color: #304875;
@@ -134,21 +153,37 @@ header .button{
     top: 55px;
     border-radius: 8px;
 }
-
+header .button:hover{
+    background-color: #304875;
+}
+.titulo{
+    text-align: center;
+    margin: 30px 0;
+    color: #192c5f;
+}
+ 
+.titulo h1{
+    margin-bottom: 15px;
+}
+ 
+.titulo h2{
+    margin: 0;
+}
+ 
 /* RESPONSIVIDADE */
-
+ 
 @media (max-width: 768px){
-
+ 
     .conteudo{
         flex-direction: column;
         gap: 20px;
     }
-
+ 
     main,
     aside{
         width: 100%;
     }
-
+ 
     .conteudo1{
         width: 100%;
     }
